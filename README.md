@@ -93,17 +93,35 @@ model Session {
 ![ログイン画面](./docs/images/01_login.png)
 
 ### 2. パスワード強度表示機能付きサインアップ画面 (リアルタイム判定)
-![サインアップ画面上部](./docs/images/02_1_signup.png)
-![サインアップ画面下部1](./docs/images/02_2_signup.png)
-![サインアップ画面下部2](./docs/images/02_3_signup.png)
-![サインアップ画面下部3](./docs/images/02_4_signup.png)
+パスワードの入力内容に応じて、強度がリアルタイムに変化しインジケータが表示されます。
+
+<details>
+<summary><b>パスワード強度の変化キャプチャ一覧 (クリックで展開)</b></summary>
+<br>
+
+| ① ユーザー名等入力欄 | ② 脆弱 |
+| :---: | :---: |
+| <img src="./docs/images/02_1_signup.png" width="380" alt="ユーザー名等入力欄" /> | <img src="./docs/images/02_2_signup.png" width="380" alt="脆弱" /> |
+| **③ 普通** | **④ 安全 (要件クリア・登録可)** |
+| <img src="./docs/images/02_3_signup.png" width="380" alt="普通" /> | <img src="./docs/images/02_4_signup.png" width="380" alt="安全" /> |
+
+</details>
 
 ### 3. 一般ユーザー用ダッシュボード (アクティブセッション一覧)
 ![一般ユーザーダッシュボード](./docs/images/03_dashboard.png)
 
 ### 4. 管理者専用制御パネル (全ユーザー監視・制御)
-![管理者ダッシュボード](./docs/images/04_1_admin.png)
-![管理者パネル](./docs/images/04_2_admin.png)
+管理者アカウントのみアクセス可能な、全ユーザーとセッションを一元管理するダッシュボードです。
+
+<details>
+<summary><b>管理者パネルのキャプチャ一覧 (クリックで展開)</b></summary>
+<br>
+
+| ① 管理者用ユーザー一覧と操作パネル | ② アカウントロック解除 / ステータス変更操作 |
+| :---: | :---: |
+| <img src="./docs/images/04_1_admin.png" width="380" alt="管理者ダッシュボード" /> | <img src="./docs/images/04_2_admin.png" width="380" alt="管理者操作" /> |
+
+</details>
 
 ### 5. ログイン失敗によるアカウントロック画面 (5回失敗時)
 ![アカウントロック](./docs/images/05_account_locked.png)
